@@ -4,6 +4,8 @@
 
 Students can gain hands-on experience in medical text mining, evidence annotation, and evaluating agentic AI workflows. Professionals can contribute through a focused review of published medical evidence or help develop the tools and methods behind the dataset.
 
+**There are no application or participation fees at any stage.** We currently operate as a non-profit initiative. Participation is voluntary, and no money changes hands. The initiative does not pay contributors, and contributors do not pay the initiative.
+
 [Express interest in an internship or contribution](https://docs.google.com/forms/d/e/1FAIpQLSfCC5j_AACTROQl6qrzakl0QDgRRI4tC6Z8syIzRBM5D3FvjQ/viewform?usp=publish-editor)
 
 ## First research project — Lung cancer CT and low-dose CT evidence dataset
@@ -18,7 +20,7 @@ We are building a structured dataset from published articles and supplementary m
 
 ## What an annotation looks like
 
-Suppose a paper reports that a low-dose CT model classified nodules that had already been detected as benign or malignant. In this illustrative example, the annotation would record:
+Suppose a paper reports that a low-dose CT model classified previously detected nodules as benign or malignant. In this illustrative example, the annotation would record the following details.
 
 | Field | Example entry |
 |---|---|
@@ -64,6 +66,6 @@ Our team of volunteer professionals and students contributes to literature revie
 
 ## Onboarding
 
-We match applicants to roles based on demonstrated skills and the work available. Onboarding may include a short practical task relevant to the role. Participation is voluntary and unpaid, and there are no application or participation fees.
+We match applicants to roles based on demonstrated skills and the work available. Onboarding may include a short practical task relevant to the role.
 
 [Express interest in an internship or contribution](https://docs.google.com/forms/d/e/1FAIpQLSfCC5j_AACTROQl6qrzakl0QDgRRI4tC6Z8syIzRBM5D3FvjQ/viewform?usp=publish-editor)
