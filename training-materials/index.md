@@ -39,6 +39,18 @@ Training video demonstrating transverse (axial) CT imaging of the thorax to supp
 
 ---
 
+## 04. Thorax Transverse CT Imaging
+
+**File:** `02_Thorax organs - plastic anatomy_360p.mp4`
+
+Training video demonstrating transverse (axial) CT imaging of the thorax to support understanding of thoracic anatomy and anatomical structures relevant to lung cancer assessment.
+
+[▶️ Watch Video](02_Thorax organs_plastic anatomy_360p.mp4)
+
+<a href="02_Thorax organs_plastic anatomy_360p.mp4" download>⬇️ Download Video</a>
+
+---
+
 ## About This Collection
 
 These resources are intended for research training, medical literature screening, evidence extraction, and structured medical text mining.
