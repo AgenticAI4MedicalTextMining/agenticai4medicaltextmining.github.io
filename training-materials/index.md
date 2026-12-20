@@ -39,11 +39,11 @@ Training video demonstrating transverse (axial) CT imaging of the thorax to supp
 
 ---
 
-## 04. Thorax Organs – Anatomy Using Plastic Models
+## 04. Thorax Organs – Plastic Anatomy
 
 **File:** `02_Thorax organs - plastic anatomy_360p.mp4`
 
-Training video demonstrating thoracic organs and their anatomical relationships using plastic anatomical models to support understanding of lung anatomy and surrounding structures relevant to lung cancer assessment.
+Training video demonstrating thoracic organs and their anatomical relationships using plastic anatomical models.
 
 [▶️ Watch Video](02_Thorax%20organs%20-%20plastic%20anatomy_360p.mp4)
 
