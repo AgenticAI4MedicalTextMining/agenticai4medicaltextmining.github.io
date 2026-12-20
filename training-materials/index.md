@@ -57,9 +57,9 @@ Training video demonstrating the anatomical structures and spatial relationships
 
 Training video demonstrating the anatomical structures of the lungs, including pulmonary lobes, airways, and associated structures, to support understanding of lung anatomy relevant to lung cancer assessment.
 
-[▶️ Watch Video](03_Lungs_anatomy.mp4)
+[▶️ Watch Video](https://agenticai4medicaltextmining.github.io/training-materials/03_Lungs_anatomy.mp4)
 
-<a href="03_Lungs_anatomy.mp4" download>⬇️ Download Video</a>
+<a href="https://agenticai4medicaltextmining.github.io/training-materials/03_Lungs_anatomy.mp4" download>⬇️ Download Video</a>
 
 ---
 
