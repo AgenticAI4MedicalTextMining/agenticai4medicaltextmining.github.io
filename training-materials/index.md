@@ -57,6 +57,23 @@ anatomical relationships using plastic anatomical models.
 
 ---
 
+## 05. Lungs – Anatomy
+
+**File:** `03_Lungs_anatomy.mp4`
+
+Training video explaining lung anatomy, including lung lobes, bronchopulmonary segments, and anatomical structures relevant to lung cancer assessment.
+
+<video controls preload="metadata" playsinline width="100%">
+  <source src="03_Lungs_anatomy.mp4" type="video/mp4">
+  Your browser does not support video playback.
+</video>
+
+[▶️ Watch Video](03_Lungs_anatomy.mp4)
+
+<a href="03_Lungs_anatomy.mp4" download>⬇️ Download Video</a>
+
+---
+
 ## About This Collection
 
 These resources are intended for research training, medical literature screening, evidence extraction, and structured medical text mining.
