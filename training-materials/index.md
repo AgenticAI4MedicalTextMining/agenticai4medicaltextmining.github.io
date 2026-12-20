@@ -43,7 +43,7 @@ Training video demonstrating transverse (axial) CT imaging of the thorax to supp
 
 **File:** `02_Thorax_organs_plastic_anatomy_360p.mp4`
 
-Training video demonstrating the anatomical structures and spatial relationships of thoracic organs using plastic anatomical models to support understanding of thoracic anatomy relevant to lung cancer assessment.
+Training video illustrating thoracic organs and their anatomical relationships using plastic models.
 
 [▶️ Watch Video](02_Thorax_organs_plastic_anatomy_360p.mp4)
 
@@ -55,7 +55,7 @@ Training video demonstrating the anatomical structures and spatial relationships
 
 **File:** `03_Lungs_anatomy.mp4`
 
-Training video demonstrating the anatomical structures of the lungs, including pulmonary lobes, airways, and associated structures, to support understanding of lung anatomy relevant to lung cancer assessment.
+Training video illustrating lung anatomy and key pulmonary structures..
 
 [▶️ Watch Video](https://agenticai4medicaltextmining.github.io/training-materials/03_Lungs_anatomy.mp4)
 
