@@ -27,13 +27,15 @@ Reference material on the Fleischner Society guidance for pulmonary nodule asses
 
 ---
 
-## 03. Thorax transverse CT imaging
+## 03. Thorax Transverse CT Imaging
 
-**File:** `02_LungCancer_Fleischner_Society_Guide.pdf`
+**File:** `01_Thorax transverse CT imaging_360p.mp4`
 
-Reference material on the Fleischner Society guidance for pulmonary nodule assessment and management.
+Training video demonstrating transverse (axial) CT imaging of the thorax to support understanding of thoracic anatomy and anatomical structures relevant to lung cancer assessment.
 
-[📄 Open / Video Thorax transverse CT imaging ](01_Thorax transverse CT imaging_360p.mp4)
+[▶️ Watch Video](01_Thorax%20transverse%20CT%20imaging_360p.mp4)
+
+<a href="01_Thorax%20transverse%20CT%20imaging_360p.mp4" download>⬇️ Download Video</a>
 
 ---
 
