@@ -51,16 +51,11 @@ Training video demonstrating the anatomical structures and spatial relationships
 
 ---
 
-## 05. Lungs – Anatomy
+## 05. Lung Anatomy
 
 **File:** `03_Lungs_anatomy.mp4`
 
-Training video explaining lung anatomy, including lung lobes, bronchopulmonary segments, and anatomical structures relevant to lung cancer assessment.
-
-<video controls preload="metadata" playsinline width="100%">
-  <source src="03_Lungs_anatomy.mp4" type="video/mp4">
-  Your browser does not support video playback.
-</video>
+Training video demonstrating the anatomical structures of the lungs, including pulmonary lobes, airways, and associated structures, to support understanding of lung anatomy relevant to lung cancer assessment.
 
 [▶️ Watch Video](03_Lungs_anatomy.mp4)
 
